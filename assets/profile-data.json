@@ -1,0 +1,72 @@
+{
+  "generated_utc": "2026-12-08T23:11:57+00:00",
+  "user": "gurugetnm",
+  "joined": "2023-10-20",
+  "followers": 6,
+  "repositories": {
+    "total_nonfork": 33,
+    "public_nonfork": 15,
+    "private_nonfork": 18
+  },
+  "stars_earned": 0,
+  "this_year": {
+    "year": 2026,
+    "commits": 758,
+    "pull_requests": 41,
+    "issues": 1,
+    "reviews": 9,
+    "repositories_contributed_to": 17,
+    "contributions": 3329
+  },
+  "all_time": {
+    "contributions": 3690,
+    "commits": 794,
+    "pull_requests": 43,
+    "issues": 1,
+    "reviews": 9,
+    "by_year": {
+      "2023": 1,
+      "2024": 8,
+      "2025": 352,
+      "2026": 3329
+    }
+  },
+  "streaks": {
+    "current_days": 3,
+    "current_range": [
+      "2026-12-06",
+      "2026-12-08"
+    ],
+    "longest_days": 13,
+    "longest_range": [
+      "2026-07-05",
+      "2026-07-17"
+    ],
+    "active_days": 289
+  },
+  "languages_by_bytes": {
+    "TypeScript": 1889590,
+    "Python": 1208817,
+    "Dart": 1084040,
+    "Swift": 135064,
+    "JavaScript": 110192,
+    "CSS": 75252,
+    "Jupyter Notebook": 22666,
+    "HTML": 8642,
+    "Shell": 8144,
+    "C": 4772,
+    "Mako": 2112,
+    "Dockerfile": 1797,
+    "Makefile": 476,
+    "Kotlin": 119,
+    "Objective-C": 38
+  },
+  "primary_language_counts": {
+    "Python": 7,
+    "TypeScript": 3,
+    "JavaScript": 1,
+    "Dart": 1,
+    "Jupyter Notebook": 1,
+    "Swift": 1
+  }
+}

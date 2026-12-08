@@ -1,0 +1,43 @@
+name: Refresh profile
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */6 * * *'   # every six hours
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-profile
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'gurugetnm/gurugetnm'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch GitHub numbers
+        # PROFILE_TOKEN (a classic PAT with read:user) keeps private contributions
+        # in the totals. Without it the counts fall back to public activity only.
+        env:
+          GH_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+        run: python3 -I scripts/fetch_profile_data.py > /dev/null
+
+      - name: Rebuild SVGs
+        run: python3 -I scripts/build_profile.py
+
+      - name: Commit if anything changed
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets
+          if git diff --cached --quiet; then
+            echo 'nothing changed'
+            exit 0
+          fi
+          git commit -m 'chore: refresh profile numbers'
+          git push
