@@ -102,7 +102,7 @@ def pretty(iso):
     return d.strftime('%d %b %Y').lstrip('0')
 
 
-LOCATION = 'COLOMBO, LK · 6.93 N'
+LOCATION = 'HIKKADUWA, LK · 6.14 N'
 
 BIO = [
     'Software Engineering undergraduate at the Informatics Institute of Technology, Colombo, on the',
