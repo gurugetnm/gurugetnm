@@ -127,11 +127,21 @@ CLUSTERS = [
 ]
 
 PROJECTS = [
+    ('GURUGE CINNAMON', 'gurugecinnamon.site', [
+        'Multilingual storefront for a Ceylon cinnamon business: product discovery, direct ordering and export',
+        'enquiries, with a separate admin console and API. A production tracker records daily output and',
+        'per-worker figures for the people actually running the operation.',
+    ], 'NEXT.JS · TYPESCRIPT · EXPRESS · MONGODB · PYTHON'),
     ('AURAMAC', 'github.com/gurugetnm/AuraMac', [
         'Native macOS lighting control for the wired ASUS ROG Strix Impact P303. A SwiftUI workspace with',
         'Lighting Studio, Presets and Audio Sync, where system audio drives six reactive modes off a live FFT',
         'spectrum. Audio is analysed in memory and never recorded. Ships as a downloadable DMG, v0.2.0.',
     ], 'SWIFT · SWIFTUI · CORE AUDIO · ACCELERATE · APPLE SILICON · GPL-3.0'),
+    ('LLM RELIABILITY LAB', 'github.com/gurugetnm/llm-reliability-lab', [
+        'Local-first lab for comparing models, prompts, RAG configurations, embedding models and retrieval',
+        'strategies against each other, with the tracking, tracing and evaluation that comparison needs.',
+        'Experiment and evaluation workflows run; the RAG engine is still open.',
+    ], 'PYTHON · FASTAPI · NEXT.JS · POSTGRESQL · DOCKER'),
     ('SUBLANKA', 'github.com/gurugetnm/sublanka', [
         'Sinhala-first Chrome extension that finds, translates and plays synchronized Sinhala subtitles over',
         'web video. Milestone 4 adds English to Sinhala machine translation that keeps every cue timing, with',
@@ -141,16 +151,6 @@ PROJECTS = [
         'Map-first public shopping guide for Pettah, Colombo. Search products, aliases, categories and street',
         'names, browse verified shops and open directions. No accounts, no dashboard, no separate backend.',
     ], 'NEXT.JS · REACT · TYPESCRIPT · TAILWIND · LEAFLET'),
-    ('LLM RELIABILITY LAB', 'github.com/gurugetnm/llm-reliability-lab', [
-        'Local-first lab for comparing models, prompts, RAG configurations, embedding models and retrieval',
-        'strategies against each other, with the tracking, tracing and evaluation that comparison needs.',
-        'Experiment and evaluation workflows run; the RAG engine is still open.',
-    ], 'PYTHON · FASTAPI · NEXT.JS · POSTGRESQL · DOCKER'),
-    ('GURUGE CINNAMON', 'gurugecinnamon.site', [
-        'Multilingual storefront for a Ceylon cinnamon business: product discovery, direct ordering and export',
-        'enquiries, with a separate admin console and API. A production tracker records daily output and',
-        'per-worker figures for the people actually running the operation.',
-    ], 'NEXT.JS · TYPESCRIPT · EXPRESS · MONGODB · PYTHON'),
     ('ACTIONVISION', 'github.com/gurugetnm/human-action-recognition', [
         'Human action recognition from video on the UCF101 dataset: frame sampling, CNN feature extraction,',
         'temporal modelling, a REST API and a demo UI. Educational, and deliberately not a surveillance or',

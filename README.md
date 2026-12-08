@@ -19,7 +19,7 @@
 
 <div align="center">
 
-[AuraMac](https://github.com/gurugetnm/AuraMac) · [SubLanka](https://github.com/gurugetnm/sublanka) · [Pettah Finder](https://github.com/gurugetnm/pettah-finder) · [LLM Reliability Lab](https://github.com/gurugetnm/llm-reliability-lab) · [Guruge Cinnamon](https://gurugecinnamon.site) · [ActionVision](https://github.com/gurugetnm/human-action-recognition)
+[Guruge Cinnamon](https://gurugecinnamon.site) · [AuraMac](https://github.com/gurugetnm/AuraMac) · [LLM Reliability Lab](https://github.com/gurugetnm/llm-reliability-lab) · [SubLanka](https://github.com/gurugetnm/sublanka) · [Pettah Finder](https://github.com/gurugetnm/pettah-finder) · [ActionVision](https://github.com/gurugetnm/human-action-recognition)
 
 </div>
 
