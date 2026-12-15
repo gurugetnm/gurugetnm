@@ -1,29 +1,29 @@
 {
-  "generated_utc": "2026-12-15T21:09:50+00:00",
+  "generated_utc": "2026-12-15T21:15:17+00:00",
   "user": "gurugetnm",
   "joined": "2023-10-20",
   "followers": 6,
   "repositories": {
-    "total_nonfork": 16,
+    "total_nonfork": 37,
     "public_nonfork": 16,
-    "private_nonfork": 0
+    "private_nonfork": 21
   },
   "stars_earned": 0,
   "this_year": {
     "year": 2026,
-    "commits": 3084,
-    "pull_requests": 128,
+    "commits": 778,
+    "pull_requests": 41,
     "issues": 1,
-    "reviews": 21,
-    "repositories_contributed_to": 38,
+    "reviews": 9,
+    "repositories_contributed_to": 18,
     "contributions": 3547
   },
   "all_time": {
     "contributions": 3908,
-    "commits": 3415,
-    "pull_requests": 148,
+    "commits": 814,
+    "pull_requests": 43,
     "issues": 1,
-    "reviews": 21,
+    "reviews": 9,
     "by_year": {
       "2023": 1,
       "2024": 8,
