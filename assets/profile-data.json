@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-25T23:00:45+00:00",
+  "generated_utc": "2026-12-26T06:02:09+00:00",
   "user": "gurugetnm",
   "joined": "2023-10-20",
   "followers": 6,
@@ -32,10 +32,10 @@
     }
   },
   "streaks": {
-    "current_days": 1,
+    "current_days": 0,
     "current_range": [
-      "2026-12-24",
-      "2026-12-24"
+      null,
+      null
     ],
     "longest_days": 16,
     "longest_range": [
